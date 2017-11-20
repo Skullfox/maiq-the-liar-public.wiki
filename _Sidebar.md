@@ -3,6 +3,5 @@
 * [[Commands|command-overview]]
     * Admin
         * [[Read me|admin-commands]]
-    * User
-        * [[123|admin-command-overview]]
+    * Special
         * [[Google Calendar|gcal]]
