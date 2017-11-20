@@ -1,4 +1,4 @@
-* Test
+* [[How to get M`aiq|install]]
     * 123 
-* test1
-        asd 
+* [[Commands|command-overview]]
+    * 123 
