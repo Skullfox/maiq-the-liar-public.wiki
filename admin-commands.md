@@ -1,4 +1,49 @@
-!guild	lang	de | en | fr		Set server language
-!guild	news	set | unset		Mark channel for auto post news
-!guild	server	set | unset		Mark channel for server changes
-!guild	pledges	set | unset		Mark channel for auto post pledges everyday
+<strong>For serverowner only:</strong>
+<table>
+<thead>
+<tr>
+<th>Command</th>
+<th>Param1</th>
+<th>Param2</th>
+<th>Param3</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><kbd>!guild</kbd></td>
+<td>lang</td>
+<td>de | en | fr</td>
+<td></td>
+<td>Set server language</td>
+</tr>
+<tr>
+<td><kbd>!guild</kbd></td>
+<td>news</td>
+<td>set | unset</td>
+<td></td>
+<td>Mark channel for auto post news</td>
+</tr>
+<tr>
+<td><kbd>!guild</kbd></td>
+<td>server</td>
+<td>set | unset</td>
+<td></td>
+<td>Mark channel for server changes</td>
+</tr>
+<tr>
+<td><kbd>!guild</kbd></td>
+<td>pledges</td>
+<td>set | unset</td>
+<td></td>
+<td>Mark channel for auto post pledges everyday</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
