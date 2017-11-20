@@ -1,6 +1,6 @@
 Welcome to the maiq-the-liar-public wiki!
 
+!(https://i.imgur.com/QgjEPJa.png)
 
-https://i.imgur.com/QgjEPJa.png
 
 
