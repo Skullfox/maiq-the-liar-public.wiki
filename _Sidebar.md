@@ -4,4 +4,4 @@
     * [[Admin|admin-command-overview]]
         * [[Commands|admin-commands]]
     * [[User|admin-command-overview]]
-        [[123|admin-command-overview]]
+        * [[123|admin-command-overview]]
