@@ -5,3 +5,4 @@
         * [[Read me|admin-commands]]
     * User
         * [[123|admin-command-overview]]
+        * [[Google Calendar|gcal]]
