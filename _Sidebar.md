@@ -1,5 +1,5 @@
 * [[How to get M`aiq|install]]
-    * 123 
+    * [[Embed Link|allow-embed-link]]
 * [[Commands|command-overview]]
     * Admin
         * [[Read me|admin-commands]]
