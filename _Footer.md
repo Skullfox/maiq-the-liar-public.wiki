@@ -1,1 +1,1 @@
-Support Maiq on [Patreon](https://www.patreon.com/maiqtheliarbot)
+Support M`aiq on [Patreon](https://www.patreon.com/maiqtheliarbot) so he can travel to Elsweyr.
