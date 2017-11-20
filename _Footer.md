@@ -1,1 +1,1 @@
-Support Maiq on [Patreon]([te](https://www.patreon.com/maiqtheliarbot))
+Support Maiq on ([Patreon](https://www.patreon.com/maiqtheliarbot))
