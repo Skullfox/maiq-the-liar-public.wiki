@@ -1,7 +1,7 @@
 * [[How to get M`aiq|install]]
     * 123 
 * [[Commands|command-overview]]
-    * [[Admin|admin-command-overview]]
+    * Admin
         * [[Commands|admin-commands]]
-    * [[User|admin-command-overview]]
+    * User
         * [[123|admin-command-overview]]
