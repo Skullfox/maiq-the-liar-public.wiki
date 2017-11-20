@@ -2,5 +2,6 @@
     * 123 
 * [[Commands|command-overview]]
     * [[Admin|admin-command-overview]]
-        * [[Admin|admin-commands]]
+        * [[Commands|admin-commands]]
     * [[User|admin-command-overview]]
+        [[123|admin-command-overview]]
