@@ -1,9 +1,6 @@
 This commands can be only used by the Serverowner or by someone who have the "maiq-admin" role assigned.
 The "maiq-admin" role need to be created on each server manually.
 
-
-
-<strong>For serverowner only:</strong>
 <table>
 <thead>
 <tr>
