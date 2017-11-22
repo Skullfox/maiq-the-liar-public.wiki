@@ -83,7 +83,7 @@ Example: <kbd>!server</kbd>
 Gets the current server status.    
 ***
 ## uespsets
-Example: <kbd>!uespsets night</kbd> or <kbd>!set night</kbd>
+Example: <kbd>!uespsets night</kbd> or <kbd>!set night</kbd>    
 Will return all sets which have night in their name.  
 ***
 ## weekly
