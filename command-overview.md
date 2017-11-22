@@ -1,3 +1,72 @@
+# Commands:
+
+
+## achievements
+Example: <kbd>!achievements clockwork</kbd>   
+Lookup for achievements, return max 5.
+***
+## alcast
+Example: <kbd>!alcast</kbd>   
+Returns the last 5 posts from [alcasthq.com](alcasthq.com).
+***
+## alcast
+Example: <kbd>!alliance</kbd>   
+Shows the current items which are sold at the alliance trader in Cyrodiil.
+***
+## creator
+Example: <kbd>!creator</kbd>   
+Verifies the creator, me, as the dev.
+***
+## dice
+Example: <kbd>!dice 5</kbd>   
+Return a random number from 0 - 5.    
+Example: <kbd>!dice 10 15</kbd>   
+Return a random number between 10 - 15.
+***
+## fishing
+Example: <kbd>!fishing</kbd>   
+Shows a image with all bait and where to use.
+***
+## gcal
+More infos here.
+***
+## guild
+More infos here.
+***
+## luxury
+Example: <kbd>!luxury</kbd>   
+Shows the current items which are sold at the luxury trader in Coldharbour.
+***
+## maiq
+Example: <kbd>!maiq</kbd>   
+Display some useful infos about the Bot.
+***
+## msets
+Example: <kbd>!msets</kbd>   
+Image that shows the sets from each chest.
+***
+## mstones
+Example: <kbd>!mstones</kbd>   
+List of all Mundusstones with a link to their location.
+***
+## news
+Example: <kbd>!news</kbd>   
+Displays the last news from ESO.
+***
+## news
+Example: <kbd>!news</kbd>   
+Displays the last news from ESO.
+***
+
+
+
+
+
+
+old stuff
+
+
+
 <strong>For all users available:</strong>
 
 Default answers are in english.
@@ -15,7 +84,7 @@ Default answers are in english.
 </thead>
 <tbody>
 <tr>
-<td><kbd>!maiq</kbd></td>
+<td>!maiq</kbd></td>
 <td> version | patreons</td>
 <td></td>
 <td></td>
