@@ -43,7 +43,7 @@ Display some useful infos about the Bot.
 ***
 ## msets
 Example: <kbd>!msets</kbd>   
-Image that shows the sets from each chest.
+Image with "all" Monstersets and in which chest they drop.
 ***
 ## mstones
 Example: <kbd>!mstones</kbd>   
@@ -51,7 +51,7 @@ List of all Mundusstones with a link to their location.
 ***
 ## news
 Example: <kbd>!news</kbd>   
-Displays the last news from ESO.
+Displays the last news from ESO.    
 Optional:    
 <kbd>!news en|de|fr</kbd>
 ***
