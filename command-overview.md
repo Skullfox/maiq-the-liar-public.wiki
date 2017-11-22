@@ -49,7 +49,7 @@ Image with "all" Monstersets and in which chest they drop.
 Example: <kbd>!mstones</kbd>   
 List of all Mundusstones with a link to their location.
 ***
-## news
+## pledges
 Example: <kbd>!news</kbd>   
 Displays the last news from ESO.    
 Optional:    
