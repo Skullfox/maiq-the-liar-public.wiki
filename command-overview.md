@@ -52,13 +52,48 @@ List of all Mundusstones with a link to their location.
 ## news
 Example: <kbd>!news</kbd>   
 Displays the last news from ESO.
+Optional:    
+<kbd>!news en|de|fr</kbd>
 ***
 ## news
-Example: <kbd>!news</kbd>   
-Displays the last news from ESO.
+Example: <kbd>!pledges</kbd>   
+Displays the todays pledges.    
+Optional:    
+<kbd>!news en|de|fr</kbd>
 ***
-
-
+## pn
+Example: <kbd>!pn</kbd>   
+Gets the latest live patchnotes.
+***
+## pts
+Example: <kbd>!pts</kbd>   
+Gets the latest pts patchnotes.
+***
+## quote
+Example: <kbd>!quote</kbd>   
+Random M'aiq quote.
+***
+## rskills
+Example: <kbd>!rskills altmer</kbd>   
+Displays all altmer racial skills.    
+Use <kbd>!rskills</kbd> for a full list of supported races.
+***
+## server
+Example: <kbd>!server</kbd>   
+Gets the current server status.    
+***
+## uespsets
+Example: <kbd>!uespsets night</kbd> or <kbd>!set night</kbd>
+Will return all sets which have night in their name.  
+***
+## weekly
+Example: <kbd>!weekly</kbd>   
+Displays the current weekly trial.  
+***
+## whois
+Example: <kbd>!whois @mrAwesome</kbd>   
+Gets information about an mentioned user.
+***
 
 
 
