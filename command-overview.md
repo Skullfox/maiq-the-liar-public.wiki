@@ -25,7 +25,7 @@ Return a random number between 10 - 15.
 ***
 ## fishing
 Example: <kbd>!fishing</kbd>   
-Shows a image with all bait and where to use.
+Shows a image with all baits and where to use.
 ***
 ## gcal
 More infos here.
