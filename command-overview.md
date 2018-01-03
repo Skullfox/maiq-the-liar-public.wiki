@@ -11,7 +11,7 @@ Returns the last 5 posts from [alcasthq.com](alcasthq.com).
 ***
 ## alliance
 Example: <kbd>!alliance</kbd>   
-Shows the current items which are sold at the alliance trader in Cyrodiil.
+Shows the current items which are sold at the weekend by the alliance trader in Cyrodiil.
 ***
 ## creator
 Example: <kbd>!creator</kbd>   
