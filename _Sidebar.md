@@ -4,4 +4,5 @@
     * Admin
         * [[Read me|admin-commands]]
     * Special
+        * [[guild|guild]]
         * [[Google Calendar|gcal]]
