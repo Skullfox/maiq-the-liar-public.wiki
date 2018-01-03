@@ -31,7 +31,7 @@ Shows a image with all baits and where to use.
 More infos here.
 ***
 ## guild
-More infos here.
+More infos [here](guild).
 ***
 ## luxury
 Example: <kbd>!luxury</kbd>   
