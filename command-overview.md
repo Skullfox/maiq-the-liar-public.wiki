@@ -9,7 +9,7 @@ Lookup for achievements, return max 5.
 Example: <kbd>!alcast</kbd>   
 Returns the last 5 posts from [alcasthq.com](alcasthq.com).
 ***
-## alcast
+## alliance
 Example: <kbd>!alliance</kbd>   
 Shows the current items which are sold at the alliance trader in Cyrodiil.
 ***
