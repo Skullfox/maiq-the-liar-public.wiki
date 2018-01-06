@@ -7,4 +7,4 @@ Examples:
 <kbd>!msend #talk this is my message posted as Maiq</kbd>   
 ***
 
-Abusing this command will result in a** block from all commands** used by M'aiq.
+Abusing this command will result in a ** block from all commands** used by M'aiq.
