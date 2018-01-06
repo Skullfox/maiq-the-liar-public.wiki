@@ -7,4 +7,4 @@ Examples:
 <kbd>!msend #talk this is my message posted as Maiq</kbd>   
 ***
 
-Abusing this command will result in a **block from all commands** used by M'aiq.
+If someone is abusing this command as Admin or Staff, i will add his Discord ID to the block list, this means u will never be able to use any command on any server from M'aiq again.
