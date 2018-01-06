@@ -3,7 +3,8 @@
 ## msend
 Syntax: <kbd>!msend #channel message</kbd>   
 **#channel** is the Discord mention for a channel.   
-![](https://i.imgur.com/iG4idnL.png)
+![](https://i.imgur.com/iG4idnL.png)   
+
 Examples:   
 <kbd>!msend #bot-area test</kbd>   
 <kbd>!msend #talk this is my message posted as Maiq</kbd>   
