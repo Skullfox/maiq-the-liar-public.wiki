@@ -1,5 +1,7 @@
 ### Work in progress
 
+Requires Serverowner or maiq-admin permissions.
+
 ## msend
 Syntax: <kbd>!msend #channel message</kbd>   
 **#channel** is the Discord mention for a channel.   
