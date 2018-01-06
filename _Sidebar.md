@@ -4,5 +4,6 @@
     * Admin
         * [[Read me|admin-commands]]
     * Special
+        * [[Send as M'aiq|msend]]
         * [[Guild|guild]]
         * [[Google Calendar|gcal]]
